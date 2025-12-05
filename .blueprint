@@ -1,0 +1,11 @@
+created:
+    - app/Http/Controllers/API/DoctorController.php
+    - database/factories/DoctorFactory.php
+    - database/migrations/2025_11_30_145518_create_doctors_table.php
+    - app/Models/Doctor.php
+    - tests/Feature/Http/Controllers/API/DoctorControllerTest.php
+    - app/Http/Resources/API/DoctorResource.php
+updated:
+    - routes/api.php
+models:
+    Doctor: { especialidad: 'string nullable', name: string, descripcion: 'text nullable', fecha: 'date nullable', image: 'string nullable', telefono: 'string nullable', idioma: 'string nullable', cedula: 'string nullable', direccion: 'string nullable', costos: 'decimal:8,2', horarioentrada: time, horariosalida: time }
